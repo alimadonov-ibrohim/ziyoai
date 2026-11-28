@@ -10,7 +10,7 @@
   *{box-sizing:border-box}
   body{margin:0;background:radial-gradient(900px 500px at 50% -10%,#2b1d5e55,transparent),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:24px}
   .card{width:100%;max-width:540px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px;box-shadow:0 24px 70px #0008}
-  .logo{width:64px;height:64px;border-radius:18px;background:linear-gradient(135deg,#7c5cff,#3b82f6);display:grid;place-items:center;font-size:30px;font-weight:800;margin-bottom:20px}
+  .logo{width:64px;height:64px;border-radius:18px;display:block;object-fit:cover;margin-bottom:20px;box-shadow:0 14px 40px #7c5cff66}
   h1{margin:0 0 8px;font-size:30px;letter-spacing:-.5px}
   p{color:var(--muted);margin:0 0 22px}
   .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 20px;border-radius:14px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:17px;transition:.2s}
@@ -26,7 +26,7 @@
 </head>
 <body>
   <div class="card">
-    <div class="logo">Z</div>
+    <img class="logo" src="/logo.png" alt="ZiyoAI logo" width="64" height="64">
     <h1>ZiyoAI Android ilovasi</h1>
     <p>Gemini asosidagi sun'iy intellekt — telefoningizda. APK fayli bepul va to'g'ridan-to'g'ri yuklanadi.</p>
     <a class="btn" href="/downloads/ziyoai.apk" download>⬇️ APK ni yuklab olish</a>

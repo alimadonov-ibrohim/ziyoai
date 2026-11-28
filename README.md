@@ -134,5 +134,8 @@ npm run apk:build
 ```
 Natija: `android/app/build/outputs/apk/debug/app-debug.apk`.
 
+Logo va ikonkalar `scripts/generate_logo.py` orqali yaratiladi (`python scripts/generate_logo.py`).
+Veb logosi `public/logo.png`, Android ikonkasi esa `android/app/src/main/res/mipmap-*`.
+
 > Eslatma: Google/GitHub kabi uchinchi tomon loginlari WebView ichida
 > cheklanishi mumkin. Email + parol bilan kirish ilovada to'liq ishlaydi.
