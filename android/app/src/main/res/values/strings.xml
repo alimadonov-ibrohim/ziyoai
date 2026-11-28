@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ZiyoAI</string>
+    <string name="title_activity_main">ZiyoAI</string>
+    <string name="package_name">uz.ziyoai.app</string>
+    <string name="custom_url_scheme">uz.ziyoai.app</string>
+</resources>

@@ -117,3 +117,22 @@ Authorization callback URL: `http://localhost:3000/api/auth/github/callback`.
 > Google orqali kirish uchun shu email manzilni ishlatishingiz kerak.
 
 Kalitlar qo'shilmagan usullar kirish ekranida o'chirilgan (disabled) ko'rinadi.
+
+## 7. Android APK
+
+`android/` papkasi Capacitor bilan yaratilgan. Ilova WebView ichida
+`https://ziyoai-silk.vercel.app` manzilini ochadi — shuning uchun internet kerak,
+lekin har doim eng so'nggi veb versiya ishlaydi.
+
+**Tayyor APK:** https://ziyoai-silk.vercel.app/downloads/ziyoai.apk
+**Yuklash sahifasi:** https://ziyoai-silk.vercel.app/download.html
+
+Qayta qurish (Windows, JDK 21 + Android SDK 35 kerak):
+```bash
+npm install
+npm run apk:build
+```
+Natija: `android/app/build/outputs/apk/debug/app-debug.apk`.
+
+> Eslatma: Google/GitHub kabi uchinchi tomon loginlari WebView ichida
+> cheklanishi mumkin. Email + parol bilan kirish ilovada to'liq ishlaydi.

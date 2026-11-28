@@ -6,12 +6,19 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js",
-    "sync:public": "node -e \"const fs=require('fs');fs.copyFileSync('ziyoai.html','public/index.html');fs.copyFileSync('ziyoai.html','public/ziyoai.html');fs.copyFileSync('google-callback.html','public/google-callback.html')\""
+    "sync:public": "node -e \"const fs=require('fs');fs.copyFileSync('ziyoai.html','public/index.html');fs.copyFileSync('ziyoai.html','public/ziyoai.html');fs.copyFileSync('google-callback.html','public/google-callback.html')\"",
+    "apk:sync": "npx cap sync android",
+    "apk:build": "npx cap sync android && cd android && gradlew.bat assembleDebug"
   },
   "engines": {
     "node": ">=18"
   },
   "dependencies": {
     "postgres": "^4.1.1"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/cli": "^7.6.11",
+    "@capacitor/core": "^7.6.11"
   }
 }

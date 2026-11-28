@@ -1,0 +1,12 @@
+{
+  "appId": "uz.ziyoai.app",
+  "appName": "ZiyoAI",
+  "webDir": "public",
+  "server": {
+    "url": "https://ziyoai-silk.vercel.app",
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

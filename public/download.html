@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>ZiyoAI — Android APK</title>
+<style>
+  :root{--bg:#09090b;--card:#18181b;--line:#27272a;--text:#fafafa;--muted:#a1a1aa;--accent:#7c5cff}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(900px 500px at 50% -10%,#2b1d5e55,transparent),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:24px}
+  .card{width:100%;max-width:540px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px;box-shadow:0 24px 70px #0008}
+  .logo{width:64px;height:64px;border-radius:18px;background:linear-gradient(135deg,#7c5cff,#3b82f6);display:grid;place-items:center;font-size:30px;font-weight:800;margin-bottom:20px}
+  h1{margin:0 0 8px;font-size:30px;letter-spacing:-.5px}
+  p{color:var(--muted);margin:0 0 22px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 20px;border-radius:14px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:17px;transition:.2s}
+  .btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+  .steps{margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+  .steps b{display:block;margin-bottom:8px}
+  ol{color:var(--muted);padding-left:22px;margin:0}
+  li{margin-bottom:8px}
+  code{background:#0006;padding:2px 6px;border-radius:6px;color:#ddd6fe}
+  .foot{margin-top:24px;font-size:13px;color:#71717a;text-align:center}
+  .foot a{color:#a78bfa}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">Z</div>
+    <h1>ZiyoAI Android ilovasi</h1>
+    <p>Gemini asosidagi sun'iy intellekt — telefoningizda. APK fayli bepul va to'g'ridan-to'g'ri yuklanadi.</p>
+    <a class="btn" href="/downloads/ziyoai.apk" download>⬇️ APK ni yuklab olish</a>
+    <div class="steps">
+      <b>O'rnatish</b>
+      <ol>
+        <li>APK ni Android telefonida oching.</li>
+        <li>Agar so'ralisa: <b>Sozlamalar → Xavfsizlik → Noma'lum manbalarga ruxsat</b> ni yoqing.</li>
+        <li><b>O'rnatish</b> tugmasini bosing va ilovani ishga tushiring.</li>
+      </ol>
+    </div>
+    <p style="margin:22px 0 0;font-size:14px">Ilova <code>ziyoai-silk.vercel.app</code> ni WebView ichida ochadi, shuning uchun internet kerak. Barcha javoblar real Gemini API dan keladi.</p>
+    <div class="foot"><a href="/">Veb versiyaga qaytish</a></div>
+  </div>
+</body>
+</html>
