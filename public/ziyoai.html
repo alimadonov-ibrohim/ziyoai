@@ -3259,6 +3259,12 @@ function settingsAccount(panel){
       '<div style="flex:1;display:flex;flex-direction:column;gap:10px"><div><label class="label">Display name</label><input class="input" id="pf-name" value="'+esc(p.name||'')+'" placeholder="Your name" maxlength="40"></div></div></div>'+
       '<div style="display:flex;flex-direction:column;gap:10px"><div><label class="label">Email <span class="badge badge-gray">optional · local only</span></label><input class="input" id="pf-email" type="email" value="'+esc(p.email||'')+'" placeholder="you@example.com"></div></div>'+
       '<div style="margin-top:16px"><button class="btn btn-primary" id="pf-save">'+icon('check',15)+' Save profile</button></div>') +
+    panelCard('ZiyoAI yuklab olish', 'Android ilovasi · bepul · to\'g\'ridan-to\'g\'ri phone\'ga o\'rnatish',
+      '<div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap"><div class="welcome-mark" style="width:52px;height:52px;border-radius:14px">'+icon('logo',24)+'</div>'+
+      '<div style="flex:1;min-width:180px"><div style="font-weight:800;font-size:1rem">ZiyoAI Android APK</div>'+
+      '<div class="hint" style="margin:4px 0 0">Gemini yordamchisini telefoniga o\'rnatish uchun faylni yuklab ol.</div></div>'+
+      '<a class="btn btn-primary" href="'+(USE_BACKEND?'/download.html':'https://ziyoai-silk.vercel.app/download.html')+'" target="_blank" rel="noopener">'+icon('download',15)+' APK yuklab olish</a></div>'+
+      '<p class="hint" style="margin:14px 0 0">O\'rnatish uchun: APK ni och → "Noma\'lum manbalarga ruxsat" → O\'rnatish. Internet kerak.</p>') +
     panelCard('Workspace', 'Applies to the sidebar and admin panel.',
       '<div><label class="label">Workspace name</label><input class="input" id="pf-ws" value="'+esc(DB.settings.workspaceName)+'" maxlength="30"></div>'+
       '<p class="hint">In a server-backed deployment this is the organization name shown to all members.</p>') +
@@ -3272,9 +3278,7 @@ function settingsAccount(panel){
       '<div><div style="font-weight:800;font-size:1.05rem">Ziyo<b>AI</b></div><div class="hint" style="margin:0">Your AI. All in one place. · v1.0</div></div></div>'+
       '<div class="kv"><span class="k">Engine</span><span class="v">Google Gemini — single-connector edition, streaming with retries</span></div>'+
       '<div class="kv"><span class="k">Storage</span><span class="v">Local-first (browser). Server-backed deployment documented in README</span></div>'+
-      '<div class="kv"><span class="k">Files</span><span class="v">PDF · DOCX · TXT · MD · CSV · XLSX · JPG · PNG · WEBP — parsed locally</span></div>'+
-      '<div class="form-row" style="border:none;margin-top:12px"><div class="fr-info"><div class="fr-title">Android ilovasi</div><div class="fr-sub">ZiyoAI ni telefoniga APK orqali o'rnatish</div></div>'+
-      '<div class="fr-ctl"><a class="btn btn-primary" href="'+(USE_BACKEND?'/download.html':'https://ziyoai-silk.vercel.app/download.html')+'" target="_blank" rel="noopener">'+icon('download',15)+' APK yuklab olish</a></div></div>') +
+      '<div class="kv"><span class="k">Files</span><span class="v">PDF · DOCX · TXT · MD · CSV · XLSX · JPG · PNG · WEBP — parsed locally</span></div>') +
     panelCard('Security notes', '',
       '<div class="kv"><span class="k">Key storage</span><span class="v">localStorage — never transmitted anywhere except Google\'s API</span></div>'+
       '<div class="kv"><span class="k">Ownership</span><span class="v">Data is scoped to this browser profile</span></div>'+
