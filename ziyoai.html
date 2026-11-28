@@ -3272,7 +3272,9 @@ function settingsAccount(panel){
       '<div><div style="font-weight:800;font-size:1.05rem">Ziyo<b>AI</b></div><div class="hint" style="margin:0">Your AI. All in one place. · v1.0</div></div></div>'+
       '<div class="kv"><span class="k">Engine</span><span class="v">Google Gemini — single-connector edition, streaming with retries</span></div>'+
       '<div class="kv"><span class="k">Storage</span><span class="v">Local-first (browser). Server-backed deployment documented in README</span></div>'+
-      '<div class="kv"><span class="k">Files</span><span class="v">PDF · DOCX · TXT · MD · CSV · XLSX · JPG · PNG · WEBP — parsed locally</span></div>') +
+      '<div class="kv"><span class="k">Files</span><span class="v">PDF · DOCX · TXT · MD · CSV · XLSX · JPG · PNG · WEBP — parsed locally</span></div>'+
+      '<div class="form-row" style="border:none;margin-top:12px"><div class="fr-info"><div class="fr-title">Android ilovasi</div><div class="fr-sub">ZiyoAI ni telefoniga APK orqali o'rnatish</div></div>'+
+      '<div class="fr-ctl"><a class="btn btn-primary" href="'+(USE_BACKEND?'/download.html':'https://ziyoai-silk.vercel.app/download.html')+'" target="_blank" rel="noopener">'+icon('download',15)+' APK yuklab olish</a></div></div>') +
     panelCard('Security notes', '',
       '<div class="kv"><span class="k">Key storage</span><span class="v">localStorage — never transmitted anywhere except Google\'s API</span></div>'+
       '<div class="kv"><span class="k">Ownership</span><span class="v">Data is scoped to this browser profile</span></div>'+
